@@ -38,3 +38,5 @@ Sin clave descargable (la organización la bloquea): se suplanta la cuenta de se
 que deja el archivo en una carpeta aparte y no toca el ADC global de gcloud.
 
 Variables: `GSC_CREDENTIALS_PATH=~/.config/hype/gcloud/application_default_credentials.json`, `GSC_SKIP_OAUTH=true`, `GSC_ALLOW_WRITE=true`. `GSC_ALLOW_DESTRUCTIVE` queda en `false`. Cada escritura se hace solo con la aprobación del propietario.
+
+**Plan B acordado con el propietario (2026-12-06):** si algún día la suplantación pide volver a iniciar sesión, se pasa a una clave de la cuenta de servicio: se desactiva `iam.disableServiceAccountKeyCreation` solo en Hype Stack, se crea la clave en `~/.config/hype/gsc-service-account.json` (permisos 600) y se puede volver a activar la política, porque la clave ya creada sigue funcionando.
