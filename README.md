@@ -321,6 +321,7 @@ If you see your properties — it's working. If not, ask: **"Call get_capabiliti
 | `GSC_DATA_STATE` | No | `"all"` | `"all"` matches the GSC dashboard. `"final"` returns only confirmed data (2–3 day lag). |
 | `GSC_ALLOW_DESTRUCTIVE` | No | `false` | Set to `"true"` to enable add/delete site and delete sitemap tools |
 | `GSC_ALLOW_WRITE` | No | `false` | Set to `"true"` to enable `submit_sitemap` (requests the write scope) without enabling the add/delete tools. Implied by `GSC_ALLOW_DESTRUCTIVE=true` |
+| `GSC_CREDENTIALS_PATH` file types | — | — | Besides service account keys, accepts any credentials file google-auth can load, e.g. the `impersonated_service_account` file written by `gcloud auth application-default login --impersonate-service-account=SA_EMAIL`. Useful when your organization blocks key creation (`iam.disableServiceAccountKeyCreation`) |
 
 ---
 

@@ -27,9 +27,14 @@ El servidor tiene una clave que puede escribir en Search Console. No corremos c�
 | Mejora | Estado | ¿Se propone al original? |
 |---|---|---|
 | `GSC_ALLOW_WRITE`: enviar sitemaps sin habilitar las herramientas de borrado. Antes era todo o nada: para enviar un sitemap había que activar `GSC_ALLOW_DESTRUCTIVE`, que también permite borrar propiedades | Hecho (2026-12-06) | Sí: propuesta en AminForou/mcp-gsc#71 (2026-12-06). La rama `feat/allow-write-upstream` de este fork es la del PR; no borrarla hasta que se cierre |
+| Credenciales sin clave descargable: `GSC_CREDENTIALS_PATH` acepta también el archivo de `gcloud auth application-default login --impersonate-service-account` (y otros tipos de google-auth). Sirve cuando la organización bloquea crear claves (`iam.disableServiceAccountKeyCreation`) | Hecho (2026-12-06) | Sí, es genérica; pendiente de aprobación del propietario |
 
 Regla: las mejoras genéricas se proponen al original para que el fork no se aleje; las propias de Hype se quedan aquí.
 
 ## Cómo lo usamos
 
-Variables: `GSC_CREDENTIALS_PATH=~/.config/hype/gsc-service-account.json`, `GSC_SKIP_OAUTH=true`, `GSC_ALLOW_WRITE=true`. `GSC_ALLOW_DESTRUCTIVE` queda en `false`. Cada escritura se hace solo con la aprobación del propietario.
+Sin clave descargable (la organización la bloquea): se suplanta la cuenta de servicio `search-console` del proyecto Hype Stack con
+`CLOUDSDK_CONFIG=~/.config/hype/gcloud gcloud auth application-default login --impersonate-service-account=<correo de la cuenta>`,
+que deja el archivo en una carpeta aparte y no toca el ADC global de gcloud.
+
+Variables: `GSC_CREDENTIALS_PATH=~/.config/hype/gcloud/application_default_credentials.json`, `GSC_SKIP_OAUTH=true`, `GSC_ALLOW_WRITE=true`. `GSC_ALLOW_DESTRUCTIVE` queda en `false`. Cada escritura se hace solo con la aprobación del propietario.
