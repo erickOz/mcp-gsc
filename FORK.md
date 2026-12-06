@@ -26,7 +26,7 @@ El servidor tiene una clave que puede escribir en Search Console. No corremos c�
 
 | Mejora | Estado | ¿Se propone al original? |
 |---|---|---|
-| `GSC_ALLOW_WRITE`: enviar sitemaps sin habilitar las herramientas de borrado. Antes era todo o nada: para enviar un sitemap había que activar `GSC_ALLOW_DESTRUCTIVE`, que también permite borrar propiedades | Hecho (2026-12-06) | Sí, es genérica; pendiente de aprobación del propietario |
+| `GSC_ALLOW_WRITE`: enviar sitemaps sin habilitar las herramientas de borrado. Antes era todo o nada: para enviar un sitemap había que activar `GSC_ALLOW_DESTRUCTIVE`, que también permite borrar propiedades | Hecho (2026-12-06) | Sí: propuesta en AminForou/mcp-gsc#71 (2026-12-06). La rama `feat/allow-write-upstream` de este fork es la del PR; no borrarla hasta que se cierre |
 
 Regla: las mejoras genéricas se proponen al original para que el fork no se aleje; las propias de Hype se quedan aquí.
 
