@@ -2,6 +2,8 @@
 
 Fork de [AminForou/mcp-gsc](https://github.com/AminForou/mcp-gsc) (MIT). Lo usamos como MCP local de Search Console, con una cuenta de servicio del proyecto de Google Cloud «Hype Stack».
 
+Papel en el ecosistema (motor de Hype Stack): [`docs/ecosistema.md`](docs/ecosistema.md). Instrucciones para agentes: [`AGENTS.md`](AGENTS.md).
+
 ## Por qué un fork
 
 El servidor tiene una clave que puede escribir en Search Console. No corremos código nuevo del original sin revisarlo antes, y aquí van nuestras mejoras.

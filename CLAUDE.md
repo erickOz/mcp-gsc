@@ -81,3 +81,8 @@ docker run -e MCP_TRANSPORT=sse -e MCP_PORT=3001 \
   -v /path/to/client_secrets.json:/app/client_secrets.json \
   -p 3001:3001 mcp-gsc
 ```
+
+## Hype Stack (fork)
+
+This fork belongs to Hype Stack. Read [`AGENTS.md`](AGENTS.md) before creating a task: it links the ecosystem note
+(`docs/ecosistema.md`) and the rule to check `growthops/docs/ecosistema/DIVISION-POR-REPO.md` §2-3 first.
